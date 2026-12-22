@@ -93,9 +93,21 @@ Default: `{}`
 
 The following outputs are exported:
 
+### <a name="output_client_id"></a> [client\_id](#output\_client\_id)
+
+Description: Client (application) id of the user assigned identity.
+
+### <a name="output_id"></a> [id](#output\_id)
+
+Description: Resource id of the user assigned identity.
+
 ### <a name="output_identity"></a> [identity](#output\_identity)
 
 Description: Name of the user assigned identity resource.
+
+### <a name="output_principal_id"></a> [principal\_id](#output\_principal\_id)
+
+Description: Object id of the identity's service principal (for role and app-role assignments).
 
 ## Resources
 
